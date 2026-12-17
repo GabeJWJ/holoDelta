@@ -16834,3 +16834,435 @@ msgstr "Pteranodon"
 msgid "hBP10-101_EFFECT"
 msgstr "◆Additional ability if attached to <Aki Rosenthal>\n■When this holomem collabs, look at the top 4 cards of your deck. Reveal 1 <Aki Rosenthal> from among them, and add it to your hand. Return the remaining cards to the bottom of your deck in any order.\n■If this holomem is downed, return the <Pteranodon> attached to this holomem to the bottom of your deck.\n\nOnly 1 tool can be attached to each of your holomem."
 
+msgid "hBP10-009_NAME"
+msgstr "Shishiro Botan"
+
+msgid "hBP10-009_ART_0_NAME"
+msgstr "Guard Crush!"
+
+msgid "hBP10-009_ART_0_EFFECT"
+msgstr "If this is the third Arts you have used this turn, this Arts gets +30."
+
+msgid "hBP10-009_BLOOM_NAME"
+msgstr "I Like It!"
+
+msgid "hBP10-009_BLOOM_EFFECT"
+msgstr "[Center Position Only] Deal 30 special damage to your opponent's center holomem."
+
+msgid "hBP10-011_NAME"
+msgstr "Shishiro Botan"
+
+msgid "hBP10-011_ART_0_NAME"
+msgstr "Mash!"
+
+msgid "hBP10-011_ART_0_EFFECT"
+msgstr "[1/Turn] After using this Arts, you may use this Arts once more."
+
+msgid "hBP10-011_COLLAB_NAME"
+msgstr "Fight..."
+
+msgid "hBP10-011_COLLAB_EFFECT"
+msgstr "Search 1 <Shishiro Botan's Arcade Controller> from your deck, and attach it to your <Shishiro Botan>. Shuffle your deck."
+
+msgid "hBP10-015_NAME"
+msgstr "Usada Pekora"
+
+msgid "hBP10-015_ART_0_NAME"
+msgstr "Peko Live Time"
+
+msgid "hBP10-015_COLLAB_NAME"
+msgstr "Let's Go, You Guys! Peko!"
+
+msgid "hBP10-015_COLLAB_EFFECT"
+msgstr "Reveal 1 <Wild Rabbit Alliance> from your deck, and add it to your hand. Shuffle your deck."
+
+msgid "hBP10-016_NAME"
+msgstr "Usada Pekora"
+
+msgid "hBP10-016_ART_0_NAME"
+msgstr "If You Have That, I'll Take It"
+
+msgid "hBP10-016_ART_0_EFFECT"
+msgstr "Look at the top 4 cards of your deck. Reveal 1 <Usada Pekora> from among them, and add it to your hand. Return the remaining cards to the bottom of your deck in any order."
+
+msgid "hBP10-016_GIFT_NAME"
+msgstr "Ping!"
+
+msgid "hBP10-016_GIFT_EFFECT"
+msgstr "[Center Position Only] All of your <Usada Pekora> other than this holomem take -20 Arts damage."
+
+msgid "hBP10-019_NAME"
+msgstr "Todoroki Hajime"
+
+msgid "hBP10-019_ART_0_NAME"
+msgstr "Overflowing Youthful Power"
+
+msgid "hBP10-019_ART_0_EFFECT"
+msgstr "If your opponent's holomem is downed by this Arts, and the dealt damage was 300 or more, put the top 4 cards of your deck as holo Power."
+
+msgid "hBP10-019_GIFT_NAME"
+msgstr "Run, Lightning of Youth!"
+
+msgid "hBP10-019_GIFT_EFFECT"
+msgstr "During your turn, your center holomem requires -2 colorless for its baton pass."
+
+msgid "hBP10-020_NAME"
+msgstr "Ayunda Risu"
+
+msgid "hBP10-020_ART_0_NAME"
+msgstr "Listen to Risu's Song!"
+
+msgid "hBP10-020_ART_0_EFFECT"
+msgstr "If a green cheer is attached to this holomem, draw 1 card."
+
+msgid "hBP10-020_COLLAB_NAME"
+msgstr "Wide Vocal Range"
+
+msgid "hBP10-020_COLLAB_EFFECT"
+msgstr "If your stage has green, blue, and yellow cheers, search 1 Debut holomem <Ayunda Risu> from your deck, and place it on your stage. Shuffle your deck."
+
+msgid "hBP10-025_NAME"
+msgstr "Ayunda Risu"
+
+msgid "hBP10-025_ART_0_NAME"
+msgstr "A Winter Miracle"
+
+msgid "hBP10-025_ART_0_EFFECT"
+msgstr "If this holomem has green, blue, and yellow cheers attached, draw 2 cards."
+
+msgid "hBP10-025_BLOOM_NAME"
+msgstr "Look Look, a Snowman!"
+
+msgid "hBP10-025_BLOOM_EFFECT"
+msgstr "You may choose 1~3 cheers from your stage, and reattach them to your holomem as you choose."
+
+msgid "hBP10-027_NAME"
+msgstr "Shirogane Noel"
+
+msgid "hBP10-027_ART_0_NAME"
+msgstr "Keep This Secret from Everyone"
+
+msgid "hBP10-027_ART_0_EFFECT"
+msgstr "If you used <Beef Bowl> this turn, this Arts gets +60."
+
+msgid "hBP10-027_BLOOM_NAME"
+msgstr "A Tender Moment with the Commander"
+
+msgid "hBP10-027_BLOOM_EFFECT"
+msgstr "You may archive 1~2 of your holo Power: Reveal 1 <Beef Bowl> from your deck for each card archived this way, and add them to your hand. Shuffle your deck."
+
+msgid "hBP10-028_NAME"
+msgstr "Himemori Luna"
+
+msgid "hBP10-028_ART_0_NAME"
+msgstr "It's a Fair Trade nanora~"
+
+msgid "hBP10-028_ART_0_EFFECT"
+msgstr "If you have an item with \"PC\" in its card name in your archive, draw 1 card."
+
+msgid "hBP10-028_COLLAB_NAME"
+msgstr "I'll Give You This"
+
+msgid "hBP10-028_COLLAB_EFFECT"
+msgstr "If your Oshi holomem is <Himemori Luna>, you may return 1 item with \"PC\" in its card name from your archive to your hand."
+
+msgid "hBP10-034_NAME"
+msgstr "Aki Rosenthal"
+
+msgid "hBP10-034_ART_0_NAME"
+msgstr "Healing Half-Elf"
+
+msgid "hBP10-034_COLLAB_NAME"
+msgstr "Bag Full"
+
+msgid "hBP10-034_COLLAB_EFFECT"
+msgstr "If you went second and it is your first turn, reveal 1 2nd holomem <Aki Rosenthal> and 1 tool from your deck, and add them to your hand. Shuffle your deck."
+
+msgid "hBP10-041_NAME"
+msgstr "Kaela Kovalskia"
+
+msgid "hBP10-041_ART_0_NAME"
+msgstr "Kaela is COOL"
+
+msgid "hBP10-041_COLLAB_NAME"
+msgstr "holoh3ro Assemble!"
+
+msgid "hBP10-041_COLLAB_EFFECT"
+msgstr "Look at the top 3 cards of your deck. Reveal 1 holomem with #ID Gen 3 from among them, and add it to your hand. Return the remaining cards to the bottom of your deck in any order."
+
+msgid "hBP10-043_NAME"
+msgstr "Hyakuto Kyoko"
+
+msgid "hBP10-043_ART_0_NAME"
+msgstr "Police On the Case!"
+
+msgid "hBP10-043_COLLAB_NAME"
+msgstr "No Time for Thinking!"
+
+msgid "hBP10-043_COLLAB_EFFECT"
+msgstr "If you have 2 or more cheers on your stage, draw 1 card."
+
+msgid "hBP10-045_NAME"
+msgstr "Hyakuto Kyoko"
+
+msgid "hBP10-045_ART_0_NAME"
+msgstr "Overflowing Passion"
+
+msgid "hBP10-045_ART_0_EFFECT"
+msgstr "Draw cards until your hand has the same number of cards as the number of cheers on your stage."
+
+msgid "hBP10-045_BLOOM_NAME"
+msgstr "The Only Way to Solve Your Problems Is Head-On!"
+
+msgid "hBP10-045_BLOOM_EFFECT"
+msgstr "If your Oshi holomem is <Hyakuto Kyoko>, you may send 1~2 cheers from your archive to this holomem."
+
+msgid "hBP10-047_NAME"
+msgstr "Juufuutei Raden"
+
+msgid "hBP10-047_ART_0_NAME"
+msgstr "The Explanation Begins"
+
+msgid "hBP10-047_COLLAB_NAME"
+msgstr "Well, See You There"
+
+msgid "hBP10-047_COLLAB_EFFECT"
+msgstr "Look at your holo Power, reveal 1 support card with #Culture from among them, and add it to your hand. Shuffle your holo Power. If you went second and it is your first turn, draw 1 card."
+
+msgid "hBP10-052_NAME"
+msgstr "Juufuutei Raden"
+
+msgid "hBP10-052_ART_0_NAME"
+msgstr "So Elegant!"
+
+msgid "hBP10-052_ART_0_EFFECT"
+msgstr "If your Oshi holomem is <Juufuutei Raden>, you may archive 3 of your holo Power: If you have 5 or more support cards with #Culture in your archive, deal 100 special damage to 2 of your opponent's holomem other than Debut."
+
+msgid "hBP10-052_GIFT_NAME"
+msgstr "Drawn in By Your Charm"
+
+msgid "hBP10-052_GIFT_EFFECT"
+msgstr "During your turn, when this holomem is placed in your archive from your holo Power, add this holomem to your hand."
+
+msgid "hBP10-054_NAME"
+msgstr "Shiori Novella"
+
+msgid "hBP10-054_ART_0_NAME"
+msgstr "Collection's Price"
+
+msgid "hBP10-054_ART_0_EFFECT"
+msgstr "If you have 4 or more support cards in your archive, this Arts gets +40."
+
+msgid "hBP10-054_BLOOM_NAME"
+msgstr "Fascinating Collectibles"
+
+msgid "hBP10-054_BLOOM_EFFECT"
+msgstr "You may archive 2 support cards from your hand: Reveal 1 <Shiori Novella> from your deck, and add it to your hand. Shuffle your deck."
+
+msgid "hBP10-056_NAME"
+msgstr "Mizumiya Su"
+
+msgid "hBP10-056_ART_0_NAME"
+msgstr "8 × 5 = 45"
+
+msgid "hBP10-056_BLOOM_NAME"
+msgstr "Try Saying the 8 Times Table"
+
+msgid "hBP10-056_BLOOM_EFFECT"
+msgstr "If your opponent's center holomem requires 3 or more colorless for its baton pass, deal 20 special damage to 1 of your opponent's holomem. You may only use Bloom Effect \"Try Saying the 8 Times Table\" once per turn."
+
+msgid "hBP10-058_NAME"
+msgstr "Mizumiya Su"
+
+msgid "hBP10-058_ART_0_NAME"
+msgstr "Pyaaaaaa"
+
+msgid "hBP10-058_ART_0_EFFECT"
+msgstr "Attach 1 <Aura> from your archive to this holomem. If your opponent's center holomem requires 5 or more colorless for its baton pass, draw 1 card."
+
+msgid "hBP10-058_COLLAB_NAME"
+msgstr "Mochi is Delicious"
+
+msgid "hBP10-058_COLLAB_EFFECT"
+msgstr "Choose 1 of your opponent's back holomem whose HP is reduced by 100 or more. Swap the chosen holomem with your opponent's center holomem."
+
+msgid "hBP10-062_NAME"
+msgstr "Ichijou Ririka"
+
+msgid "hBP10-062_ART_0_NAME"
+msgstr "Tekoyafu"
+
+msgid "hBP10-062_ART_0_EFFECT"
+msgstr "This Arts gets +10 for each <Struggle Meal> in your archive."
+
+msgid "hBP10-062_BLOOM_NAME"
+msgstr "Relaxed CEO"
+
+msgid "hBP10-062_BLOOM_EFFECT"
+msgstr "Reveal 1 <You'll Eat What Ririka Cooked, Right?> from your deck, and add it to your hand. Shuffle your deck."
+
+msgid "hBP10-065_NAME"
+msgstr "Ichijou Ririka"
+
+msgid "hBP10-065_ART_0_NAME"
+msgstr "I'm Weally Shorry."
+
+msgid "hBP10-065_ART_0_EFFECT"
+msgstr "If your life has been reduced from your initial life by 4 or more, this Arts gets +60. If your life has been reduced from your initial life by 6 or more, this Arts gets +100 instead."
+
+msgid "hBP10-065_BLOOM_NAME"
+msgstr "Drunken Wakame"
+
+msgid "hBP10-065_BLOOM_EFFECT"
+msgstr "[Center Position Only] If your life has been reduced from your initial life by 4 or more, return 1 cheer from your opponent's center holomem to the bottom of the cheer deck. If returned, send the top card of your cheer deck to this holomem."
+
+msgid "hBP10-066_NAME"
+msgstr "Takane Lui"
+
+msgid "hBP10-066_ART_0_NAME"
+msgstr "haHA"
+
+msgid "hBP10-066_ART_0_EFFECT"
+msgstr "[Center Position Only] If this holomem bloomed this turn, this Arts gets +70."
+
+msgid "hBP10-066_GIFT_NAME"
+msgstr "Negotiations Concluded"
+
+msgid "hBP10-066_GIFT_EFFECT"
+msgstr "If your Oshi holomem is <Takane Lui>, and your holomem was downed during your opponent's previous turn, during your main phase, you may ignore bloom level and bloom your Debut holomem using this holomem from your hand."
+
+msgid "hBP10-069_NAME"
+msgstr "Achichi Mela"
+
+msgid "hBP10-069_ART_0_NAME"
+msgstr "Girl with a Mask"
+
+msgid "hBP10-069_GIFT_NAME"
+msgstr "\"Asobi\" Heart"
+
+msgid "hBP10-069_GIFT_EFFECT"
+msgstr "[1/Turn] When this holomem takes Arts damage, draw 1 card."
+
+msgid "hBP10-071_NAME"
+msgstr "Achichi Mela"
+
+msgid "hBP10-071_ART_0_NAME"
+msgstr "I Won't Lose, Ya Hear!"
+
+msgid "hBP10-071_ART_0_EFFECT"
+msgstr "You may return 20 holomem with Gift from your archive to your deck and shuffle your deck: Your opponent gets life -1."
+
+msgid "hBP10-071_GIFT_NAME"
+msgstr "I Won't Fall for Nothin'!"
+
+msgid "hBP10-071_GIFT_EFFECT"
+msgstr "If this holomem is downed, you may return 1 <Achichi Mela> from your archive to your hand."
+
+msgid "hBP10-074_NAME"
+msgstr "Suzuna Tsuzuri"
+
+msgid "hBP10-074_ART_0_NAME"
+msgstr "I Ate It Without Reading It!"
+
+msgid "hBP10-074_COLLAB_NAME"
+msgstr "Where Was That Letter I Was Supposed to Deliver?"
+
+msgid "hBP10-074_COLLAB_EFFECT"
+msgstr "Draw 1 card. If the number of cheers on your stage is less than your opponent's, draw 2 cards instead, and return 1 card from your hand to the bottom of your deck."
+
+msgid "hBP10-077_NAME"
+msgstr "Suzuna Tsuzuri"
+
+msgid "hBP10-077_ART_0_NAME"
+msgstr "I'll Give You Headpats"
+
+msgid "hBP10-077_ART_0_EFFECT"
+msgstr "If the number of cheers on your stage is less than your opponent's, choose 1 holomem on your stage. During this turn, the chosen holomem gets Arts+30."
+
+msgid "hBP10-077_COLLAB_NAME"
+msgstr "Searching for the Greatest Fun"
+
+msgid "hBP10-077_COLLAB_EFFECT"
+msgstr "Send 1~3 cheers from your opponent's archive to 1 of their holomem."
+
+msgid "hBP10-078_NAME"
+msgstr "Suzuna Tsuzuri"
+
+msgid "hBP10-078_ART_0_NAME"
+msgstr "Resident Comfort-Type Member"
+
+msgid "hBP10-078_ART_0_EFFECT"
+msgstr "If there are 5 or more cheers on your opponent's stage, this Arts gets +50. If there are 7 or more cheers on your opponent's stage, this Arts gets +80 instead."
+
+msgid "hBP10-078_GIFT_NAME"
+msgstr "Secretly Working as a Courier"
+
+msgid "hBP10-078_GIFT_EFFECT"
+msgstr "[Center Position Only] During your opponent's turn, if the number of cheers on your stage is less than your opponent's, this holomem takes -20 Arts damage."
+
+msgid "hBP10-082_NAME"
+msgstr "Koganei Niko"
+
+msgid "hBP10-082_ART_0_NAME"
+msgstr "Tiger Life"
+
+msgid "hBP10-082_COLLAB_NAME"
+msgstr "I Want to Connect with Tigers"
+
+msgid "hBP10-082_COLLAB_EFFECT"
+msgstr "If your Oshi holomem is <Koganei Niko>, you may archive the top card of your cheer deck: Draw 1 card."
+
+msgid "hBP10-086_NAME"
+msgstr "Ayunda Mode"
+
+msgid "hBP10-086_EFFECT"
+msgstr "This card can only be used if your Oshi holomem is <Ayunda Risu>.\n\nChoose 1 of the following abilities to use.\n■Choose 1 card other than cheer from your opponent's archive. Return the chosen card to the bottom of your opponent's deck.\n■Your opponent archives 1 tool from their stage.\n\nYou may only use <Ayunda Mode> once per turn."
+
+msgid "hBP10-088_NAME"
+msgstr "The Recipient (Target) Is... You, Right?"
+
+msgid "hBP10-088_EFFECT"
+msgstr "This card can only be used if all holomem on your stage are holomem with #ASOBI★MAWARI-TAI!.\n\nDraw 2 cards. If the number of cheers on your stage is less than your opponent's, deal 20 special damage to 1 of your opponent's holomem."
+
+msgid "hBP10-094_NAME"
+msgstr "Juufuutei Raden's Art Museum Tour"
+
+msgid "hBP10-094_EFFECT"
+msgstr "This card can only be used if your Oshi holomem is <Juufuutei Raden>.\n\nPut the top card of your deck as holo Power.\nYou may only use <Juufuutei Raden's Art Museum Tour> once per turn."
+
+msgid "hBP10-097_NAME"
+msgstr "You'll Eat What Ririka Cooked, Right?"
+
+msgid "hBP10-097_EFFECT"
+msgstr "Choose 1 <Ichijou Ririka> on your stage. During this turn, the chosen holomem gets Arts+10. If you have 3 or more <Struggle Meal> in your archive, send 1 cheer from your archive to your <Ichijou Ririka>.\nYou may only use <You'll Eat What Ririka Cooked, Right?> once per turn."
+
+msgid "hBP10-098_NAME"
+msgstr "Ririka's Kitchen"
+
+msgid "hBP10-098_EFFECT"
+msgstr "This card can only be used if your Oshi holomem is <Ichijou Ririka> and your life has been reduced from your initial life by 7 or more.\n\nYour opponent archives the top 2 cards of their holo Power. Put the top 2 cards of your deck as holo Power."
+
+msgid "hBP10-102_NAME"
+msgstr "Suzuna Tsuzuri's Rifle"
+
+msgid "hBP10-102_EFFECT"
+msgstr "The <Suzuna Tsuzuri> this tool is attached to gets Arts+10.\n\n◆Additional ability if attached to a 1st or greater holomem <Suzuna Tsuzuri>\n■When this holomem used Arts, deal 20 special damage to 1 of your opponent's holomem with 3 or more cheers attached.\n\nOnly 1 tool can be attached to each of your holomem."
+
+msgid "hY01-016_NAME"
+msgstr "White Cheer"
+
+msgid "hY02-014_NAME"
+msgstr "Green Cheer"
+
+msgid "hY03-019_NAME"
+msgstr "Red Cheer"
+
+msgid "hY04-016_NAME"
+msgstr "Blue Cheer"
+
+msgid "hY05-013_NAME"
+msgstr "Purple Cheer"
+
+msgid "hY06-013_NAME"
+msgstr "Yellow Cheer"
+

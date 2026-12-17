@@ -16834,3 +16834,435 @@ msgstr ""
 msgid "hBP10-101_EFFECT"
 msgstr ""
 
+msgid "hBP10-009_NAME"
+msgstr ""
+
+msgid "hBP10-009_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-009_ART_0_EFFECT"
+msgstr ""
+
+msgid "hBP10-009_BLOOM_NAME"
+msgstr ""
+
+msgid "hBP10-009_BLOOM_EFFECT"
+msgstr ""
+
+msgid "hBP10-011_NAME"
+msgstr ""
+
+msgid "hBP10-011_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-011_ART_0_EFFECT"
+msgstr ""
+
+msgid "hBP10-011_COLLAB_NAME"
+msgstr ""
+
+msgid "hBP10-011_COLLAB_EFFECT"
+msgstr ""
+
+msgid "hBP10-015_NAME"
+msgstr ""
+
+msgid "hBP10-015_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-015_COLLAB_NAME"
+msgstr ""
+
+msgid "hBP10-015_COLLAB_EFFECT"
+msgstr ""
+
+msgid "hBP10-016_NAME"
+msgstr ""
+
+msgid "hBP10-016_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-016_ART_0_EFFECT"
+msgstr ""
+
+msgid "hBP10-016_GIFT_NAME"
+msgstr ""
+
+msgid "hBP10-016_GIFT_EFFECT"
+msgstr ""
+
+msgid "hBP10-019_NAME"
+msgstr ""
+
+msgid "hBP10-019_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-019_ART_0_EFFECT"
+msgstr ""
+
+msgid "hBP10-019_GIFT_NAME"
+msgstr ""
+
+msgid "hBP10-019_GIFT_EFFECT"
+msgstr ""
+
+msgid "hBP10-020_NAME"
+msgstr ""
+
+msgid "hBP10-020_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-020_ART_0_EFFECT"
+msgstr ""
+
+msgid "hBP10-020_COLLAB_NAME"
+msgstr ""
+
+msgid "hBP10-020_COLLAB_EFFECT"
+msgstr ""
+
+msgid "hBP10-025_NAME"
+msgstr ""
+
+msgid "hBP10-025_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-025_ART_0_EFFECT"
+msgstr ""
+
+msgid "hBP10-025_BLOOM_NAME"
+msgstr ""
+
+msgid "hBP10-025_BLOOM_EFFECT"
+msgstr ""
+
+msgid "hBP10-027_NAME"
+msgstr ""
+
+msgid "hBP10-027_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-027_ART_0_EFFECT"
+msgstr ""
+
+msgid "hBP10-027_BLOOM_NAME"
+msgstr ""
+
+msgid "hBP10-027_BLOOM_EFFECT"
+msgstr ""
+
+msgid "hBP10-028_NAME"
+msgstr ""
+
+msgid "hBP10-028_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-028_ART_0_EFFECT"
+msgstr ""
+
+msgid "hBP10-028_COLLAB_NAME"
+msgstr ""
+
+msgid "hBP10-028_COLLAB_EFFECT"
+msgstr ""
+
+msgid "hBP10-034_NAME"
+msgstr ""
+
+msgid "hBP10-034_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-034_COLLAB_NAME"
+msgstr ""
+
+msgid "hBP10-034_COLLAB_EFFECT"
+msgstr ""
+
+msgid "hBP10-041_NAME"
+msgstr ""
+
+msgid "hBP10-041_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-041_COLLAB_NAME"
+msgstr ""
+
+msgid "hBP10-041_COLLAB_EFFECT"
+msgstr ""
+
+msgid "hBP10-043_NAME"
+msgstr ""
+
+msgid "hBP10-043_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-043_COLLAB_NAME"
+msgstr ""
+
+msgid "hBP10-043_COLLAB_EFFECT"
+msgstr ""
+
+msgid "hBP10-045_NAME"
+msgstr ""
+
+msgid "hBP10-045_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-045_ART_0_EFFECT"
+msgstr ""
+
+msgid "hBP10-045_BLOOM_NAME"
+msgstr ""
+
+msgid "hBP10-045_BLOOM_EFFECT"
+msgstr ""
+
+msgid "hBP10-047_NAME"
+msgstr ""
+
+msgid "hBP10-047_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-047_COLLAB_NAME"
+msgstr ""
+
+msgid "hBP10-047_COLLAB_EFFECT"
+msgstr ""
+
+msgid "hBP10-052_NAME"
+msgstr ""
+
+msgid "hBP10-052_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-052_ART_0_EFFECT"
+msgstr ""
+
+msgid "hBP10-052_GIFT_NAME"
+msgstr ""
+
+msgid "hBP10-052_GIFT_EFFECT"
+msgstr ""
+
+msgid "hBP10-054_NAME"
+msgstr ""
+
+msgid "hBP10-054_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-054_ART_0_EFFECT"
+msgstr ""
+
+msgid "hBP10-054_BLOOM_NAME"
+msgstr ""
+
+msgid "hBP10-054_BLOOM_EFFECT"
+msgstr ""
+
+msgid "hBP10-056_NAME"
+msgstr ""
+
+msgid "hBP10-056_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-056_BLOOM_NAME"
+msgstr ""
+
+msgid "hBP10-056_BLOOM_EFFECT"
+msgstr ""
+
+msgid "hBP10-058_NAME"
+msgstr ""
+
+msgid "hBP10-058_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-058_ART_0_EFFECT"
+msgstr ""
+
+msgid "hBP10-058_COLLAB_NAME"
+msgstr ""
+
+msgid "hBP10-058_COLLAB_EFFECT"
+msgstr ""
+
+msgid "hBP10-062_NAME"
+msgstr ""
+
+msgid "hBP10-062_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-062_ART_0_EFFECT"
+msgstr ""
+
+msgid "hBP10-062_BLOOM_NAME"
+msgstr ""
+
+msgid "hBP10-062_BLOOM_EFFECT"
+msgstr ""
+
+msgid "hBP10-065_NAME"
+msgstr ""
+
+msgid "hBP10-065_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-065_ART_0_EFFECT"
+msgstr ""
+
+msgid "hBP10-065_BLOOM_NAME"
+msgstr ""
+
+msgid "hBP10-065_BLOOM_EFFECT"
+msgstr ""
+
+msgid "hBP10-066_NAME"
+msgstr ""
+
+msgid "hBP10-066_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-066_ART_0_EFFECT"
+msgstr ""
+
+msgid "hBP10-066_GIFT_NAME"
+msgstr ""
+
+msgid "hBP10-066_GIFT_EFFECT"
+msgstr ""
+
+msgid "hBP10-069_NAME"
+msgstr ""
+
+msgid "hBP10-069_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-069_GIFT_NAME"
+msgstr ""
+
+msgid "hBP10-069_GIFT_EFFECT"
+msgstr ""
+
+msgid "hBP10-071_NAME"
+msgstr ""
+
+msgid "hBP10-071_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-071_ART_0_EFFECT"
+msgstr ""
+
+msgid "hBP10-071_GIFT_NAME"
+msgstr ""
+
+msgid "hBP10-071_GIFT_EFFECT"
+msgstr ""
+
+msgid "hBP10-074_NAME"
+msgstr ""
+
+msgid "hBP10-074_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-074_COLLAB_NAME"
+msgstr ""
+
+msgid "hBP10-074_COLLAB_EFFECT"
+msgstr ""
+
+msgid "hBP10-077_NAME"
+msgstr ""
+
+msgid "hBP10-077_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-077_ART_0_EFFECT"
+msgstr ""
+
+msgid "hBP10-077_COLLAB_NAME"
+msgstr ""
+
+msgid "hBP10-077_COLLAB_EFFECT"
+msgstr ""
+
+msgid "hBP10-078_NAME"
+msgstr ""
+
+msgid "hBP10-078_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-078_ART_0_EFFECT"
+msgstr ""
+
+msgid "hBP10-078_GIFT_NAME"
+msgstr ""
+
+msgid "hBP10-078_GIFT_EFFECT"
+msgstr ""
+
+msgid "hBP10-082_NAME"
+msgstr ""
+
+msgid "hBP10-082_ART_0_NAME"
+msgstr ""
+
+msgid "hBP10-082_COLLAB_NAME"
+msgstr ""
+
+msgid "hBP10-082_COLLAB_EFFECT"
+msgstr ""
+
+msgid "hBP10-086_NAME"
+msgstr ""
+
+msgid "hBP10-086_EFFECT"
+msgstr ""
+
+msgid "hBP10-088_NAME"
+msgstr ""
+
+msgid "hBP10-088_EFFECT"
+msgstr ""
+
+msgid "hBP10-094_NAME"
+msgstr ""
+
+msgid "hBP10-094_EFFECT"
+msgstr ""
+
+msgid "hBP10-097_NAME"
+msgstr ""
+
+msgid "hBP10-097_EFFECT"
+msgstr ""
+
+msgid "hBP10-098_NAME"
+msgstr ""
+
+msgid "hBP10-098_EFFECT"
+msgstr ""
+
+msgid "hBP10-102_NAME"
+msgstr ""
+
+msgid "hBP10-102_EFFECT"
+msgstr ""
+
+msgid "hY01-016_NAME"
+msgstr ""
+
+msgid "hY02-014_NAME"
+msgstr ""
+
+msgid "hY03-019_NAME"
+msgstr ""
+
+msgid "hY04-016_NAME"
+msgstr ""
+
+msgid "hY05-013_NAME"
+msgstr ""
+
+msgid "hY06-013_NAME"
+msgstr ""
+

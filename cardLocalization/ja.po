@@ -16834,3 +16834,435 @@ msgstr "プテラノドン"
 msgid "hBP10-101_EFFECT"
 msgstr "◆〈アキ・ローゼンタール〉に付いていたら能力追加\n■このホロメンがコラボした時、自分のデッキの上から４枚を見る。その中から、〈アキ・ローゼンタール〉１枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。\n■このホロメンがダウンした時、このホロメンに付いている 〈プテラノドン〉１枚をデッキの下に戻す。\n\nツールは、自分のホロメン１人につき１枚だけ付けられる。"
 
+msgid "hBP10-009_NAME"
+msgstr "獅白ぼたん"
+
+msgid "hBP10-009_ART_0_NAME"
+msgstr "ガードクラッシュ！"
+
+msgid "hBP10-009_ART_0_EFFECT"
+msgstr "このアーツがこのターンに使う3回目のアーツなら、このアーツ+30。"
+
+msgid "hBP10-009_BLOOM_NAME"
+msgstr "スキあり！"
+
+msgid "hBP10-009_BLOOM_EFFECT"
+msgstr "[センターポジション限定]相手のセンターホロメンに特殊ダメージ30を与える。"
+
+msgid "hBP10-011_NAME"
+msgstr "獅白ぼたん"
+
+msgid "hBP10-011_ART_0_NAME"
+msgstr "連打！"
+
+msgid "hBP10-011_ART_0_EFFECT"
+msgstr "[ターンに1回]このアーツを使った後、同じアーツをもう1回使える。"
+
+msgid "hBP10-011_COLLAB_NAME"
+msgstr "争え…"
+
+msgid "hBP10-011_COLLAB_EFFECT"
+msgstr "自分のデッキから、〈獅白ぼたんのアケコン〉1枚を自分の〈獅白ぼたん〉に付ける。そしてデッキをシャッフルする。"
+
+msgid "hBP10-015_NAME"
+msgstr "兎田ぺこら"
+
+msgid "hBP10-015_ART_0_NAME"
+msgstr "ぺこらいぶの時間"
+
+msgid "hBP10-015_COLLAB_NAME"
+msgstr "あんたたち、いくわよ！ぺこ！"
+
+msgid "hBP10-015_COLLAB_EFFECT"
+msgstr "自分のデッキから、〈野うさぎ同盟〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。"
+
+msgid "hBP10-016_NAME"
+msgstr "兎田ぺこら"
+
+msgid "hBP10-016_ART_0_NAME"
+msgstr "あわよくばもっていく"
+
+msgid "hBP10-016_ART_0_EFFECT"
+msgstr "自分のデッキの上から4枚を見る。その中から、〈兎田ぺこら〉1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。"
+
+msgid "hBP10-016_GIFT_NAME"
+msgstr "こーうん！"
+
+msgid "hBP10-016_GIFT_EFFECT"
+msgstr "[センターポジション限定]このホロメン以外の自分の〈兎田ぺこら〉全員が受けるアーツダメージ-20。"
+
+msgid "hBP10-019_NAME"
+msgstr "轟はじめ"
+
+msgid "hBP10-019_ART_0_NAME"
+msgstr "あふれる青春パワー"
+
+msgid "hBP10-019_ART_0_EFFECT"
+msgstr "このアーツで相手のホロメンをダウンさせた時、与えたダメージが300以上なら、自分のデッキの上から4枚をホロパワーにする。"
+
+msgid "hBP10-019_GIFT_NAME"
+msgstr "走れ、青春の稲妻！"
+
+msgid "hBP10-019_GIFT_EFFECT"
+msgstr "自分のターンの間、自分のセンターホロメンのバトンタッチに必要な無色-2。"
+
+msgid "hBP10-020_NAME"
+msgstr "アユンダ・リス"
+
+msgid "hBP10-020_ART_0_NAME"
+msgstr "リスの歌、聴いてね！"
+
+msgid "hBP10-020_ART_0_EFFECT"
+msgstr "このホロメンに緑エールが付いているなら、自分のデッキを1枚引く。"
+
+msgid "hBP10-020_COLLAB_NAME"
+msgstr "幅広い声質"
+
+msgid "hBP10-020_COLLAB_EFFECT"
+msgstr "自分のステージに[緑青黄]エールがあるなら、自分のデッキから、Debut〈アユンダ・リス〉1枚をステージに出す。そしてデッキをシャッフルする。"
+
+msgid "hBP10-025_NAME"
+msgstr "アユンダ・リス"
+
+msgid "hBP10-025_ART_0_NAME"
+msgstr "冬の奇跡"
+
+msgid "hBP10-025_ART_0_EFFECT"
+msgstr "このホロメンに[緑青黄]エールが付いているなら、自分のデッキを2枚引く。"
+
+msgid "hBP10-025_BLOOM_NAME"
+msgstr "見て見て、雪だるま！"
+
+msgid "hBP10-025_BLOOM_EFFECT"
+msgstr "自分のステージのエール1～3枚を選び、自分のホロメンに割り振って付け替えられる。"
+
+msgid "hBP10-027_NAME"
+msgstr "白銀ノエル"
+
+msgid "hBP10-027_ART_0_NAME"
+msgstr "みんなにはナイショだよ"
+
+msgid "hBP10-027_ART_0_EFFECT"
+msgstr "このターンに自分が〈牛丼〉を使っていたなら、このアーツ+60。"
+
+msgid "hBP10-027_BLOOM_NAME"
+msgstr "団長と過ごす甘いひととき"
+
+msgid "hBP10-027_BLOOM_EFFECT"
+msgstr "自分のホロパワー1～2枚をアーカイブできる:アーカイブしたホロパワー1枚につき、自分のデッキから、〈牛丼〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。"
+
+msgid "hBP10-028_NAME"
+msgstr "姫森ルーナ"
+
+msgid "hBP10-028_ART_0_NAME"
+msgstr "等価交換なのら～"
+
+msgid "hBP10-028_ART_0_EFFECT"
+msgstr "自分のアーカイブにカード名に「パソコン」を含むアイテムがあるなら、自分のデッキを1枚引く。"
+
+msgid "hBP10-028_COLLAB_NAME"
+msgstr "これあげるのらね"
+
+msgid "hBP10-028_COLLAB_EFFECT"
+msgstr "自分の推しホロメンが〈姫森ルーナ〉なら、自分のアーカイブのカード名に「パソコン」を含むアイテム1枚を手札に戻せる。"
+
+msgid "hBP10-034_NAME"
+msgstr "アキ・ローゼンタール"
+
+msgid "hBP10-034_ART_0_NAME"
+msgstr "癒し系ハーフエルフ"
+
+msgid "hBP10-034_COLLAB_NAME"
+msgstr "にもパン"
+
+msgid "hBP10-034_COLLAB_EFFECT"
+msgstr "自分が後攻で最初のターンなら、自分のデッキから、［2nd〈アキ・ローゼンタール〉とツール］1枚ずつを公開し、手札に加える。そしてデッキをシャッフルする。"
+
+msgid "hBP10-041_NAME"
+msgstr "カエラ・コヴァルスキア"
+
+msgid "hBP10-041_ART_0_NAME"
+msgstr "Kaela is COOL"
+
+msgid "hBP10-041_COLLAB_NAME"
+msgstr "holoh3ro集合！"
+
+msgid "hBP10-041_COLLAB_EFFECT"
+msgstr "自分のデッキの上から3枚を見る。その中から、#ID3期生を持つホロメン1枚を公開し、手札に加える。そして残ったカードを好きな順でデッキの下に戻す。"
+
+msgid "hBP10-043_NAME"
+msgstr "百灯キョーコ"
+
+msgid "hBP10-043_ART_0_NAME"
+msgstr "ポリス出勤！"
+
+msgid "hBP10-043_COLLAB_NAME"
+msgstr "考えてるヒマなんてない！"
+
+msgid "hBP10-043_COLLAB_EFFECT"
+msgstr "自分のステージにエールが2枚以上あるなら、自分のデッキを1枚引く。"
+
+msgid "hBP10-045_NAME"
+msgstr "百灯キョーコ"
+
+msgid "hBP10-045_ART_0_NAME"
+msgstr "ほとばしる情熱"
+
+msgid "hBP10-045_ART_0_EFFECT"
+msgstr "自分の手札が自分のステージのエールの枚数と同じになるまで、自分のデッキを引く。"
+
+msgid "hBP10-045_BLOOM_NAME"
+msgstr "お困りごとは解決あるのみ"
+
+msgid "hBP10-045_BLOOM_EFFECT"
+msgstr "自分の推しホロメンが〈百灯キョーコ〉なら、自分のアーカイブのエール1～2枚をこのホロメンに送れる。"
+
+msgid "hBP10-047_NAME"
+msgstr "儒烏風亭らでん"
+
+msgid "hBP10-047_ART_0_NAME"
+msgstr "解説開始"
+
+msgid "hBP10-047_COLLAB_NAME"
+msgstr "さて、お立ち会い"
+
+msgid "hBP10-047_COLLAB_EFFECT"
+msgstr "自分のホロパワーを見る。その中から、#文化を持つサポート1枚を公開し、手札に加える。そしてホロパワーをシャッフルする。自分が後攻で最初のターンなら、自分のデッキを1枚引く。"
+
+msgid "hBP10-052_NAME"
+msgstr "儒烏風亭らでん"
+
+msgid "hBP10-052_ART_0_NAME"
+msgstr "マジ雅じゃんそれ～！"
+
+msgid "hBP10-052_ART_0_EFFECT"
+msgstr "自分の推しホロメンが〈儒烏風亭らでん〉なら、自分のホロパワー3枚をアーカイブできる:自分のアーカイブに#文化を持つサポートが5枚以上あるなら、相手のDebut以外のホロメン2人に特殊ダメージ100を与える。"
+
+msgid "hBP10-052_GIFT_NAME"
+msgstr "風情に誘われて"
+
+msgid "hBP10-052_GIFT_EFFECT"
+msgstr "自分のターンで、このホロメンがホロパワーからアーカイブに置かれた時、このホロメンを自分の手札に加える。"
+
+msgid "hBP10-054_NAME"
+msgstr "シオリ・ノヴェラ"
+
+msgid "hBP10-054_ART_0_NAME"
+msgstr "コレクションの対価"
+
+msgid "hBP10-054_ART_0_EFFECT"
+msgstr "自分のアーカイブにサポートが4枚以上あるなら、このアーツ+40。"
+
+msgid "hBP10-054_BLOOM_NAME"
+msgstr "魅力的な収集物"
+
+msgid "hBP10-054_BLOOM_EFFECT"
+msgstr "自分の手札のサポート2枚をアーカイブできる:自分のデッキから、〈シオリ・ノヴェラ〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。"
+
+msgid "hBP10-056_NAME"
+msgstr "水宮枢"
+
+msgid "hBP10-056_ART_0_NAME"
+msgstr "8×5＝45"
+
+msgid "hBP10-056_BLOOM_NAME"
+msgstr "8の段言ってみて"
+
+msgid "hBP10-056_BLOOM_EFFECT"
+msgstr "相手のセンターホロメンのバトンタッチに必要な無色が3つ以上なら、相手のホロメン1人に特殊ダメージ20を与える。自分のブルームエフェクト「8の段言ってみて」はターンに1回しか使えない。"
+
+msgid "hBP10-058_NAME"
+msgstr "水宮枢"
+
+msgid "hBP10-058_ART_0_NAME"
+msgstr "ぴゃーーーーーーーー"
+
+msgid "hBP10-058_ART_0_EFFECT"
+msgstr "自分のアーカイブの〈けはい〉1枚をこのホロメンに付ける。その後、相手のセンターホロメンのバトンタッチに必要な無色が5つ以上なら、自分のデッキを1枚引く。"
+
+msgid "hBP10-058_COLLAB_NAME"
+msgstr "もちうまい"
+
+msgid "hBP10-058_COLLAB_EFFECT"
+msgstr "相手のHPが100以上減っているバックホロメン1人を選ぶ。選んだホロメンと相手のセンターホロメンを交代させる。"
+
+msgid "hBP10-062_NAME"
+msgstr "一条莉々華"
+
+msgid "hBP10-062_ART_0_NAME"
+msgstr "てこやふ"
+
+msgid "hBP10-062_ART_0_EFFECT"
+msgstr "自分のアーカイブの〈限界飯〉1枚につき、このアーツ+10。"
+
+msgid "hBP10-062_BLOOM_NAME"
+msgstr "リラックスプレジデント"
+
+msgid "hBP10-062_BLOOM_EFFECT"
+msgstr "自分のデッキから、〈莉々華が作ったご飯食べられるよね？〉1枚を公開し、手札に加える。そしてデッキをシャッフルする。"
+
+msgid "hBP10-065_NAME"
+msgstr "一条莉々華"
+
+msgid "hBP10-065_ART_0_NAME"
+msgstr "ろんとうにすみせまんでした。"
+
+msgid "hBP10-065_ART_0_EFFECT"
+msgstr "自分のライフが初期ライフから4以上減っているなら、このアーツ+60。6以上減っているなら、かわりに、このアーツ+100。"
+
+msgid "hBP10-065_BLOOM_NAME"
+msgstr "酔っぱらいわかめ"
+
+msgid "hBP10-065_BLOOM_EFFECT"
+msgstr "[センターポジション限定]自分のライフが初期ライフから4以上減っているなら、相手のセンターホロメンのエール1枚をエールデッキの下に戻す。戻したなら、自分のエールデッキの上から1枚をこのホロメンに送る。"
+
+msgid "hBP10-066_NAME"
+msgstr "鷹嶺ルイ"
+
+msgid "hBP10-066_ART_0_NAME"
+msgstr "ﾊｯﾊｰ↑"
+
+msgid "hBP10-066_ART_0_EFFECT"
+msgstr "[センターポジション限定]このターンにこのホロメンがBloomしていたなら、このアーツ+70。"
+
+msgid "hBP10-066_GIFT_NAME"
+msgstr "交渉成立"
+
+msgid "hBP10-066_GIFT_EFFECT"
+msgstr "自分の推しホロメンが〈鷹嶺ルイ〉で、前の相手のターンに自分のホロメンがダウンしていたなら、自分のメインステップに、自分のDebutホロメンを、手札のこのホロメンを使ってBloomレベルを無視してBloomできる。"
+
+msgid "hBP10-069_NAME"
+msgstr "熱千めら"
+
+msgid "hBP10-069_ART_0_NAME"
+msgstr "お面の少女"
+
+msgid "hBP10-069_GIFT_NAME"
+msgstr "「アソビ」心"
+
+msgid "hBP10-069_GIFT_EFFECT"
+msgstr "[ターンに1回]このホロメンがアーツダメージを受けた時、自分のデッキを1枚引く。"
+
+msgid "hBP10-071_NAME"
+msgstr "熱千めら"
+
+msgid "hBP10-071_ART_0_NAME"
+msgstr "わしは負けんのじゃー！"
+
+msgid "hBP10-071_ART_0_EFFECT"
+msgstr "自分のアーカイブのギフトを持つホロメン20枚をデッキに戻してシャッフルできる:相手のライフ-1。"
+
+msgid "hBP10-071_GIFT_NAME"
+msgstr "タダでは転ばない"
+
+msgid "hBP10-071_GIFT_EFFECT"
+msgstr "このホロメンがダウンした時、自分のアーカイブの〈熱千めら〉1枚を手札に戻せる。"
+
+msgid "hBP10-074_NAME"
+msgstr "鈴鳴つづり"
+
+msgid "hBP10-074_ART_0_NAME"
+msgstr "読まずにたべちゃった！"
+
+msgid "hBP10-074_COLLAB_NAME"
+msgstr "渡す手紙はどこだっけ？"
+
+msgid "hBP10-074_COLLAB_EFFECT"
+msgstr "自分のデッキを1枚引く。自分のステージのエールの枚数が相手より少ないなら、かわりに、自分のデッキを2枚引き、手札1枚をデッキの下に戻す。"
+
+msgid "hBP10-077_NAME"
+msgstr "鈴鳴つづり"
+
+msgid "hBP10-077_ART_0_NAME"
+msgstr "よしよししてあげます"
+
+msgid "hBP10-077_ART_0_EFFECT"
+msgstr "自分のステージのエールの枚数が相手より少ないなら、自分のステージのホロメン1人を選ぶ。このターンの間、選んだホロメンのアーツ+30。"
+
+msgid "hBP10-077_COLLAB_NAME"
+msgstr "最高のアソビを求めて"
+
+msgid "hBP10-077_COLLAB_EFFECT"
+msgstr "相手のアーカイブのエール1～3枚を相手のホロメン1人に送る。"
+
+msgid "hBP10-078_NAME"
+msgstr "鈴鳴つづり"
+
+msgid "hBP10-078_ART_0_NAME"
+msgstr "「よしよし」担当"
+
+msgid "hBP10-078_ART_0_EFFECT"
+msgstr "相手のステージにエールが5枚以上あるなら、このアーツ+50。相手のステージのエールが7枚以上あるなら、かわりに、このアーツ+80。"
+
+msgid "hBP10-078_GIFT_NAME"
+msgstr "暗躍する運び屋"
+
+msgid "hBP10-078_GIFT_EFFECT"
+msgstr "[センターポジション限定]相手のターンで、自分のステージのエールの枚数が相手より少ないなら、このホロメンが受けるアーツダメージ-20。"
+
+msgid "hBP10-082_NAME"
+msgstr "虎金妃笑虎"
+
+msgid "hBP10-082_ART_0_NAME"
+msgstr "虎のいる生活"
+
+msgid "hBP10-082_COLLAB_NAME"
+msgstr "虎と繋がりたい"
+
+msgid "hBP10-082_COLLAB_EFFECT"
+msgstr "自分の推しホロメンが〈虎金妃笑虎〉なら、自分のエールデッキの上から1枚をアーカイブできる:自分のデッキを1枚引く。"
+
+msgid "hBP10-086_NAME"
+msgstr "アユンダモード"
+
+msgid "hBP10-086_EFFECT"
+msgstr "このカードは、自分の推しホロメンが〈アユンダ・リス〉でなければ使えない。\n\n以下の能力から1つを選んで使う。\n\n■相手のアーカイブのエール以外のカードを1枚選ぶ。選んだカードを相手のデッキの下に戻す。\n■相手は、自身のステージのツール1枚をアーカイブする。\n\n自分の〈アユンダモード〉はターンに1回しか使えない。"
+
+msgid "hBP10-088_NAME"
+msgstr "お届け先 (ターゲット) は--あなた, ですねっ?"
+
+msgid "hBP10-088_EFFECT"
+msgstr "このカードは、自分のステージのホロメン全員が#アソビ★まわり隊を持つホロメンでなければ使えない。\n\n自分のデッキを2枚引く。自分のステージのエールの枚数が相手より少ないなら、相手のホロメン1人に特殊ダメージ20を与える。"
+
+msgid "hBP10-094_NAME"
+msgstr "儒烏風亭らでんの美術館巡り"
+
+msgid "hBP10-094_EFFECT"
+msgstr "このカードは、自分の推しホロメンが〈儒烏風亭らでん〉でなければ使えない。\n\n自分のデッキの上から1枚をホロパワーにする。\n自分の〈儒烏風亭らでんの美術館巡り〉はターンに1回しか使えない。"
+
+msgid "hBP10-097_NAME"
+msgstr "莉々華が作ったご飯食べられるよね?"
+
+msgid "hBP10-097_EFFECT"
+msgstr "自分のステージの〈一条莉々華〉1人を選ぶ。このターンの間、選んだホロメンのアーツ+10。その後、自分のアーカイブに〈限界飯〉が3枚以上あるなら、自分のアーカイブのエール1枚を自分の〈一条莉々華〉に送る。\n自分の〈莉々華が作ったご飯食べられるよね？〉はターンに1回しか使えない。"
+
+msgid "hBP10-098_NAME"
+msgstr "Ririka's Kitchen"
+
+msgid "hBP10-098_EFFECT"
+msgstr "このカードは、自分の推しホロメンが〈一条莉々華〉で、自分のライフが初期ライフから7以上減っていなければ使えない。\n\n相手は、自身のホロパワーの上から2枚をアーカイブする。その後、自分のデッキの上から2枚をホロパワーにする。"
+
+msgid "hBP10-102_NAME"
+msgstr "鈴鳴つづりのライフル"
+
+msgid "hBP10-102_EFFECT"
+msgstr "このツールが付いている〈鈴鳴つづり〉のアーツ+10。\n\n◆1st以上の〈鈴鳴つづり〉に付いていたら能力追加\n■このホロメンがアーツを使った時、相手のエールが3枚以上付いているホロメン1人に特殊ダメージ20を与える。\n\nツールは、自分のホロメン1人につき1枚だけ付けられる。"
+
+msgid "hY01-016_NAME"
+msgstr "白エール"
+
+msgid "hY02-014_NAME"
+msgstr "緑エール"
+
+msgid "hY03-019_NAME"
+msgstr "赤エール"
+
+msgid "hY04-016_NAME"
+msgstr "青エール"
+
+msgid "hY05-013_NAME"
+msgstr "紫エール"
+
+msgid "hY06-013_NAME"
+msgstr "黄エール"
+
